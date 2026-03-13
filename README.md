@@ -5,8 +5,8 @@ Sentinel is a high-integrity Smart Contract built on the Solana blockchain (via 
 🚀 **Project Status**
 The contract has been successfully optimized, compiled, and deployed to the **Solana Devnet**.
 
-* **Program ID:** `944aEoBkDc3hE1UjrQic4gA88psCNHy6yqzQPs2t31hS`
-* **Explorer:** [View on Solana Explorer](https://explorer.solana.com/address/944aEoBkDc3hE1UjrQic4gA88psCNHy6yqzQPs2t31hS?cluster=devnet)
+* **Program ID:** `9DhDJEzfQN83y8EgjeKnrvRV1vf74gyrRL3qCBHLyuet`
+* **Explorer:** [View on Solana Explorer](https://explorer.solana.com/address/9DhDJEzfQN83y8EgjeKnrvRV1vf74gyrRL3qCBHLyuet?cluster=devnet)
 * **Status:** **Fully Functional** (Full lifecycle: File -> Dispute -> Resolve verified).
 * **Anchor Version:** 0.29.0
 
